@@ -1,0 +1,10 @@
+{
+    "name": "php/mvc-example",
+    "description": "Simple PHP MVC example.",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {}
+}

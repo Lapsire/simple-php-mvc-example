@@ -1,0 +1,8 @@
+# Ignore composer files
+vendor/
+
+# Ignore logs
+files/logs/
+
+# Ignore uploaded files
+public/uploads
